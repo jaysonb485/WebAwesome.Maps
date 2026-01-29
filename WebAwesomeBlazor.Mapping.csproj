@@ -1,0 +1,61 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<IsPackable>true</IsPackable>
+		<AssemblyVersion>1.0.6</AssemblyVersion>
+		<RootNamespace>WebAwesomeBlazor.Mapping</RootNamespace>
+		<Title>Web Awesome Blazor Mapping</Title>
+		<PackageProjectUrl>https://github.com/jaysonb485/WebAwesome.Maps/</PackageProjectUrl>
+		<PackageReadmeFile>docs\READMENuget.md</PackageReadmeFile>
+		<PackageIcon>icon.png</PackageIcon>
+		<PackageDescription>Mapping extensions for WebAwesomeBlazor.</PackageDescription>
+		<RepositoryUrl>https://github.com/jaysonb485/WebAwesome.Maps/</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>blazor;components;ui;web;c#</PackageTags>
+		<PackageReleaseNotes>First release to nuget.</PackageReleaseNotes>
+		<PackageLicenseExpression> GPL-3.0-or-later</PackageLicenseExpression>
+		<Version>$(AssemblyVersion)</Version>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="Google\GoogleMapControlPositions.cs" />
+		<Compile Remove="Google\GoogleMapCustomControl.cs" />
+		<Compile Remove="Google\GoogleMapCustomControlBase.cs" />
+		<Compile Remove="Google\GoogleMapEventInfo.cs" />
+		<Compile Remove="Google\GoogleMapGestureHandlingTypes.cs" />
+		<Compile Remove="Google\GoogleMapInfoWindow.cs" />
+		<Compile Remove="Google\GoogleMapMarker.cs" />
+		<Compile Remove="Google\GoogleMapMarkerAnimationTypes.cs" />
+		<Compile Remove="Google\GoogleMapMarkerBase.cs" />
+		<Compile Remove="Google\GoogleMapMarkerCustomIcon.cs" />
+		<Compile Remove="Google\GoogleMapMarkerCustomIconAnchors.cs" />
+		<Compile Remove="Google\GoogleMapMarkerLabel.cs" />
+		<Compile Remove="Google\GoogleMapMarkerLabelIcon.cs" />
+		<Compile Remove="Google\GoogleMapMarkerShape.cs" />
+		<Compile Remove="Google\GoogleMapMarkerShapeTypes.cs" />
+		<Compile Remove="Google\GoogleMapMarkerSizes.cs" />
+		<Compile Remove="Google\GoogleMapMarkerStyle.cs" />
+		<Compile Remove="Google\GoogleMapTypeControlOptions.cs" />
+		<Compile Remove="Google\GoogleMapTypeControlStyles.cs" />
+		<Compile Remove="Google\GoogleMapTypeCustomStyle.cs" />
+		<Compile Remove="Google\GoogleMapTypes.cs" />
+		<Compile Remove="Google\GoogleStaticMapImageFormats.cs" />
+		<Compile Remove="Google\GoogleStaticMapMarker.cs" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<SupportedPlatform Include="browser" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.2" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="10.0.2" />
+		<PackageReference Include="WebAwesomeBlazor" Version="1.1.2" />
+	</ItemGroup>
+
+</Project>

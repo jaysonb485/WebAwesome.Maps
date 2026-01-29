@@ -1,0 +1,17 @@
+﻿@inject Services.GooglePlacesWebService _googlePlacesWebService
+
+<WebAwesomeBlazor.Extended.AutoCompleteInput @ref="_autoCompleteInput" AllowNewItems="@AllowNew"
+                                             ItemNameProperty="Description"
+                                             ItemValueProperty="PlaceId" TValue="Services.PlaceSuggestionDto"
+                                             AddNewItemFunction="AddNewAddress"
+                                             LoadingText="Loading..."
+                                             MinimumSearchLength="5"
+                                             SearchFunction="SearchAddress"
+                                             Value="@SelectedAddress" ValueChanged="OnSelectedAddressChanged"
+                                             DebounceDelay="500"
+                                             Class="@Class"
+                                             Style="@Style"
+                                             Placeholder="@PlaceholderText"
+                                             Label="@Label"
+                                             Hint="@Hint"
+                                             />
